@@ -1,0 +1,20 @@
+{
+  "id": "velostream",
+  "name": "VeloStream",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "velostream",
+      "name": "VeloStream",
+      "description": "Fast 2-hop Nuvio plugin — Hindi-first (down to 720p), English/Original/Korean/Japanese/Chinese (+ clubbed Hindi/English), 4K Remux/BluRay & DV/HDR priority, 360p & CAM dropped, ES5 universal",
+      "version": "1.0.0",
+      "author": "VeloStream",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/velostream.js",
+      "enabled": true,
+      "formats": ["mp4", "m3u8"],
+      "logo": "https://www.google.com/s2/favicons?domain=vidrock.net&sz=128",
+      "contentLanguage": ["hi", "en", "ko", "ja", "zh"]
+    }
+  ]
+}
